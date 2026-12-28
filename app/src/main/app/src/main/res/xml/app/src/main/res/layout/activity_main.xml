@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#070707"
+    android:gravity="center"
+    android:orientation="vertical"
+    android:padding="24dp">
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="⚡ QIZ BOOSTER"
+        android:textColor="#FF1744"
+        android:textSize="28sp"
+        android:textStyle="bold" />
+
+    <TextView
+        android:id="@+id/tvStatus"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="14dp"
+        android:text="3GB RAM Gaming Mode Ready"
+        android:textColor="#E0E0E0"
+        android:textSize="14sp" />
+
+    <Button
+        android:id="@+id/btnEnableAccess"
+        android:layout_width="match_parent"
+        android:layout_height="52dp"
+        android:layout_marginTop="30dp"
+        android:backgroundTint="#1C1C1C"
+        android:text="1. ENABLE AUTO-STOP SERVICE"
+        android:textColor="#FF5252" />
+
+    <Button
+        android:id="@+id/btnBoost"
+        android:layout_width="match_parent"
+        android:layout_height="62dp"
+        android:layout_marginTop="16dp"
+        android:backgroundTint="#D50000"
+        android:text="⚡ BOOST &amp; LAUNCH FREE FIRE"
+        android:textColor="#FFFFFF"
+        android:textSize="16sp"
+        android:textStyle="bold" />
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="48dp"
+        android:text="Powered By Ishan Sandeepa"
+        android:textColor="#757575"
+        android:textSize="12sp" />
+</LinearLayout>
